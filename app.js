@@ -184,7 +184,7 @@ const PROJECTS = [
     category: "Radio",
     s: 6,                 // placeholder
     x: 0.80,
-    description: "Independent community radio in Barcelona, founded in 2024 to amplify local artists and cultural collectives. Weekly Sunday YouTube broadcasts from the cultural space F O C. We are two people co-running the radio, sharing the creative direction, organization, volunteer management, finance, struggle, and happiness. This year we officially became an association, won the INJUVE grant, and were able to invest funds in covering our resident artists' mobility. Sometimes I record a show as dj gaviscon — you can check it below. Cute bonus: we recently built a tool to help guests pick a pose for their pre-show portrait — try it below :)",
+    description: "Independent community radio in Barcelona, founded in 2024 to amplify local artists and cultural collectives. Weekly Sunday YouTube broadcasts from the cultural space F O C. We are two people co-running the radio, sharing the creative direction, organization, volunteer management, finance, struggle, and happiness. This year we officially became an association, won the INJUVE grant, and were able to invest funds in covering our resident artists' mobility. Sometimes I record a show as dj gaviscon — you can check it below. Aaaand we recently built a tool to help guests pick a pose for their pre-show portrait — try it below :)",
     links: [
       { label: "web", url: "https://www.canino.fm" },
       { label: "ig", url: "https://www.instagram.com/canino.fm"},
